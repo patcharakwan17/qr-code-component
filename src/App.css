@@ -1,0 +1,44 @@
+body{
+  font-family: "Outfit", sans-serif;
+}
+section.card {
+  width: 320px;
+  margin: auto;
+  border-radius: 16px;
+  background-color: #fff;
+}
+.qrcode-img{
+  padding: 16px;
+}
+.qrcode-img img{
+  width: 100%;
+  border-radius: 10px;
+}
+
+#root{
+  background-color: #D5E1EF;
+}
+
+.detail{
+  text-align: center;
+  font-size: 15px;
+  padding: 8px 16px 40px 16px;
+  font-weight: 400;
+}
+
+.detail h1{
+  font-size: 22px;
+  font-weight: 700;
+  color: #1F314F;
+  font-family: "Outfit", sans-serif;
+  letter-spacing: normal;
+  margin: 0 0 16px 0;
+  line-height: 27px;
+}
+
+.detail p{
+  font-size: 15px;
+  font-weight: 400;
+  color: #68778D;
+  padding: 0 20px 0 20px;
+}
