@@ -1,7 +1,5 @@
 import { useState } from 'react'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from './assets/vite.svg'
-// import heroImg from './assets/hero.png'
+import qrCodeImg from './assets/image-qr-code.png';
 import './App.css'
 
 function App() {
@@ -10,7 +8,7 @@ function App() {
     <>
       <section className="card">
         <div className="qrcode-img">
-          <img src='/src/assets/image-qr-code.png' />
+          <img src={qrCodeImg} alt='qrcode'/>
         </div>
         <div className='detail'>
           <h1>Improve your front-end skills by building projects</h1>
